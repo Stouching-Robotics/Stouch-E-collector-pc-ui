@@ -1,6 +1,0 @@
-*.sh text eol=lf
-*.so* binary
-*.dll binary
-collector-serial-reader binary
-collector-cedar-transcode binary
-collector-mpp-worker binary

@@ -4,7 +4,7 @@ set "BUNDLE_DIR=%~dp0"
 set "RUNTIME_DIR=%BUNDLE_DIR%.runtime"
 
 if not exist "%BUNDLE_DIR%sdk\collector" (
-    echo [install] ERROR: sdk\collector directory not found.
+    echo [install] ERROR: sdk\collector directory not found. Run git submodule update --init --recursive or download a release bundle.
     exit /b 1
 )
 

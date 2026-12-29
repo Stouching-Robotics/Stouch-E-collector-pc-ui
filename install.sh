@@ -26,7 +26,7 @@ if ! command -v "$base_python" >/dev/null || ! "$base_python" -c 'import sys; sy
 fi
 
 if [[ ! -d "$bundle_dir/sdk/collector" ]]; then
-  echo '[install] ERROR: sdk/collector directory not found.' >&2
+  echo '[install] ERROR: sdk/collector directory not found. Run git submodule update --init --recursive or download a release bundle.' >&2
   exit 1
 fi
 

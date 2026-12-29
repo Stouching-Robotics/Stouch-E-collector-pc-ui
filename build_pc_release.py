@@ -103,7 +103,7 @@ def _resolve_sdk(sdk_dir: Path | None) -> Path:
     candidate = SCRIPT_DIR / 'sdk'
     if (candidate / 'collector').is_dir():
         return candidate
-    raise FileNotFoundError('Could not locate collector-sdk (expected ./sdk or --sdk-dir)')
+    raise FileNotFoundError('Could not locate collector-sdk. Run git submodule update --init --recursive or pass --sdk-dir.')
 
 
 def _copy_pc_sdk(

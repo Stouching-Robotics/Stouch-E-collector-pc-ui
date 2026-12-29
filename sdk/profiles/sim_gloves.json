@@ -1,7 +1,0 @@
-{
-  "storage": {"format": "raw"},
-  "devices": [
-    {"type": "sim_glove", "name": "left", "options": {}},
-    {"type": "sim_glove", "name": "right", "options": {"drift_ppm": -8000}}
-  ]
-}
